@@ -29,11 +29,11 @@
     "chat-messages": {
       "enabled": true,
       "repeat": true,
-      "repeat-delay": 120,
+      "repeat-delay": 100,
       "messages": [
         "I'm a regular player",
-        "Subscribe to Tanush_yt!",
-        "In instagram Follow tanushh.___"
+        "Subscribe to Tanush_ytt!",
+        "Follow in insta tanushh.___"
       ]
     },
     "chat-log": true,
